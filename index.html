@@ -1,259 +1,41 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shivam Gupta | Product Manager</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  :root {
-    --bg: #0c0c0b; --bg2: #141413; --bg3: #1c1c1a;
-    --line: rgba(255,255,255,0.08); --line2: rgba(255,255,255,0.15);
-    --text: #f0ede8; --text2: #9a9790; --text3: #5a5855;
-    --accent: #c8a96e; --accent2: #e8c98e;
-    --serif: 'Playfair Display', Georgia, serif;
-    --sans: 'DM Sans', sans-serif;
-    --mono: 'DM Mono', monospace;
-  }
-  html { scroll-behavior: smooth; }
-  body { background: var(--bg); color: var(--text); font-family: var(--sans); font-weight: 300; line-height: 1.7; overflow-x: hidden; cursor: none; }
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shivam Gupta | Product Manager</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet"><style>
+:root{--paper:#f8f7f3;--white:#fff;--ink:#1b2737;--muted:#506071;--blue:#2447c5;--line:#d9dce1;--mono:"IBM Plex Mono",monospace;--sans:"Manrope",system-ui,sans-serif;--gutter:clamp(22px,6vw,88px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--paper);color:var(--ink);font:500 16px/1.7 var(--sans);overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #e88525;outline-offset:4px}em{font-style:normal;color:var(--blue)}[hidden]{display:none!important}h1,h2,h3,p{margin:0}strong{font-weight:800}nav{position:sticky;top:0;z-index:10;height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px;background:rgba(248,247,243,.97);border-bottom:1px solid var(--line);padding:0 var(--gutter)}.nav-logo{font-weight:800;letter-spacing:-.055em;font-size:21px;white-space:nowrap}.nav-links{display:flex;align-items:center;list-style:none;padding:0;margin:0;gap:clamp(14px,2.5vw,35px)}.nav-links a{font-size:14px;color:var(--muted);font-weight:700}.nav-links a:hover,.btn-ghost:hover{color:var(--blue)}.nav-cta,.btn-primary{background:var(--blue);color:white;padding:12px 19px;font-weight:800;font-size:14px;border:1px solid var(--blue);border-radius:5px;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}.nav-cta:hover,.btn-primary:hover{background:#1938a9}.nav-toggle{display:none}section:not(#hero){padding:78px var(--gutter);border-top:1px solid var(--line)}#hero{max-width:1600px;margin:auto;padding:66px var(--gutter) 64px;display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr);gap:clamp(28px,6vw,96px);align-items:center}.hero-eyebrow{font:500 13px/1.5 var(--mono);color:var(--blue);margin-bottom:24px}.hero-name{font-size:clamp(72px,10vw,154px);line-height:.88;letter-spacing:-.095em;font-weight:800;margin-left:-.06em}.hero-name br{display:none}.hero-name em{display:block}.hero-tagline{font-size:18px;line-height:1.65;color:var(--muted);max-width:540px;margin-top:30px}.hero-tagline strong{color:var(--ink)}.hero-actions{display:flex;gap:22px;align-items:center;margin-top:25px;flex-wrap:wrap}.btn-ghost{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:14px;color:var(--blue)}.btn-ghost svg{display:none}.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;border-top:1px solid var(--line);padding-top:24px;margin-top:30px;max-width:560px}.stat-num{font-size:37px;font-weight:800;letter-spacing:-.07em;line-height:1.15}.stat-num span{color:var(--blue)}.stat-label{font-size:13px;line-height:1.4;color:var(--muted);margin-top:5px}.hero-scroll-indicator{display:none}.cover{min-height:510px;background:var(--blue);color:#fff;padding:30px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;border-radius:5px;box-shadow:10px 10px 0 #dce0ea}.cover:before{content:"";position:absolute;inset:0;background-image:linear-gradient(90deg,transparent calc(100% - 1px),rgba(255,255,255,.15) 0),linear-gradient(0deg,transparent calc(100% - 1px),rgba(255,255,255,.15) 0);background-size:calc(100% / 6) calc(100% / 8);pointer-events:none}.cover>*{position:relative}.cover-top{display:flex;justify-content:space-between;align-items:center;font:500 13px var(--mono)}.cover-mark{border:1px solid #ffffff80;padding:8px;font:700 16px var(--sans);letter-spacing:-.06em}.cover-title{font-weight:800;font-size:clamp(50px,6vw,96px);letter-spacing:-.09em;line-height:.96;margin:36px 0}.cover-title span{color:#ffcf85}.cover-links a{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #ffffff50;padding:12px 0;font-size:15px;font-weight:700}.cover-links a:hover{color:#ffcf85}.cover-links a span:last-child{font-size:21px}.section-index{font:500 12px/1.5 var(--mono);color:var(--blue);margin-bottom:11px}.section-title{font-size:clamp(34px,4.6vw,65px);font-weight:800;letter-spacing:-.065em;line-height:1.04}.section-title em{color:var(--blue)}.journey-header,.impact-header,.work-header,.testimonial-header{margin-bottom:34px}.journey-header br,.impact-header br{display:none}#about{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);column-gap:70px;align-items:start}#about .section-index{grid-column:1/-1}#about .about-body{font-size:17px;color:var(--muted)}.about-body p+p{margin-top:16px}.about-body strong{color:var(--ink)}.timeline{max-width:1100px;margin-left:auto}.tl-item{display:grid;grid-template-columns:200px 1fr;gap:35px;padding:30px 0;border-top:1px solid var(--line)}.tl-year{font:500 13px/1.6 var(--mono);color:var(--muted);padding-top:4px}.tl-current{font-size:12px;color:#1e765b;margin-top:7px}.tl-current:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#1e765b;margin-right:7px}.tl-role{font-size:25px;font-weight:800;letter-spacing:-.04em;line-height:1.25}.tl-company{color:var(--blue);font-size:15px;font-weight:800;margin:5px 0 11px}.tl-desc{color:var(--muted);font-size:16px;max-width:760px}.tl-tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}.tag{font:500 12px/1.4 var(--mono);padding:5px 9px;background:#e9edf6;color:#35486a;border-radius:3px}#impact{background:#e9edf6}.impact-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #aebbd6;border-left:1px solid #aebbd6}.impact-cell{min-height:195px;padding:24px 20px;border-right:1px solid #aebbd6;border-bottom:1px solid #aebbd6}.impact-num{font-size:clamp(32px,4.1vw,61px);font-weight:800;color:var(--blue);letter-spacing:-.08em;line-height:1;margin-bottom:14px}.impact-num span{font-size:.86em}.impact-label{font-size:15px;font-weight:700;line-height:1.4}.impact-source{font:400 12px/1.4 var(--mono);color:var(--muted);margin-top:15px}.work-section-label{font-size:20px;font-weight:800;letter-spacing:-.04em;margin:10px 0 16px}.filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:23px}.filter{border:1px solid #b9c2d0;background:transparent;border-radius:4px;padding:8px 15px;color:var(--muted);font-weight:700;font-size:14px}.filter.active{background:var(--ink);border-color:var(--ink);color:white}.project-grid,.work-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.project-card{background:var(--white);border:1px solid var(--line);border-radius:5px;overflow:hidden;display:flex;flex-direction:column}.visual{background:#e5eaf9;min-height:200px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}.visual.b{background:#e6f1e9}.visual.c{background:#f3e8da}.visual.d{background:#e9e7f3}.visual small{font:500 12px/1.5 var(--mono);color:#465571}.visual-caption{font-size:12px;color:#4d5b6b;line-height:1.4}.diagram{display:flex;align-items:center;gap:5px}.node{background:#fff;border:1px solid #bfc9da;border-radius:4px;flex:1;min-width:0;text-align:center;padding:14px 5px;font-size:12px;font-weight:800;line-height:1.4}.node.final{background:#2447c5;color:white;border-color:#2447c5}.connector{height:1px;width:11px;min-width:5px;background:#667eae;position:relative}.connector:after{content:"";width:5px;height:5px;position:absolute;right:0;top:-2px;border-top:1px solid #667eae;border-right:1px solid #667eae;transform:rotate(45deg)}.bar-line{display:grid;grid-template-columns:50px minmax(0,1fr) 38px;gap:10px;align-items:center;font-size:13px;margin:9px 0}.bar-track{height:13px;background:#d0e2d6;border-radius:2px;overflow:hidden}.bar-fill{height:100%;background:#95bda0}.bar-fill.after{background:#19764d}.chart-big{font-size:28px;font-weight:800;color:#19764d;letter-spacing:-.05em}.chart-big span{font-size:13px;font-weight:600;color:#325d48;letter-spacing:normal}.mini-board{background:white;padding:12px;border:1px solid #cbc7e0;border-radius:4px}.mini-head{font-size:15px;font-weight:800;margin-bottom:5px}.mini-row{display:flex;align-items:center;gap:8px;font-size:13px;padding:5px 0;border-top:1px solid #e7e4ef;line-height:1.3}.mini-box{color:#1d7653}.stat-pill{margin-left:auto;color:#2447c5;font-weight:800}.cardbody{padding:23px;display:flex;flex-direction:column;flex:1}.meta{font:500 12px/1.4 var(--mono);color:var(--blue);margin-bottom:10px}.cardbody h3{font-size:24px;font-weight:800;letter-spacing:-.045em;line-height:1.22;margin-bottom:10px}.cardbody p{color:var(--muted);font-size:16px;line-height:1.6;margin-bottom:19px}.card-foot{margin-top:auto;border-top:1px solid var(--line);padding-top:15px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.card-foot b{font-size:14px;color:var(--blue)}.card-foot button{background:transparent;border:1px solid #afb9d7;border-radius:4px;color:var(--blue);font-size:13px;font-weight:800;padding:7px 10px}.card-foot button:hover{background:var(--blue);color:white}.work-section-gap{height:50px}.cs-card{border:1px solid var(--line);background:transparent;padding:24px;border-radius:4px;transition:background .15s,border-color .15s;display:block}.cs-card:hover{border-color:var(--blue);background:#e9edf6}.work-card-type{font:500 12px var(--mono);color:var(--blue);margin-bottom:12px}.work-card-title{font-size:21px;line-height:1.25;letter-spacing:-.035em;font-weight:800;margin-bottom:9px}.work-card-desc{color:var(--muted);font-size:15px;line-height:1.65}#awards{display:grid;grid-template-columns:minmax(180px,.5fr) minmax(0,1.5fr);gap:38px}.award-item{border-top:1px solid var(--line);padding:20px 0;display:grid;grid-template-columns:110px 1fr;gap:22px}.award-year{font:500 13px var(--mono);color:var(--muted);padding-top:4px}.award-name{font-weight:800;font-size:20px;letter-spacing:-.03em}.award-desc{font-size:15px;color:var(--muted);margin-top:5px}.testimonials-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:24px}.testimonial-card{background:#fff;border:1px solid var(--line);padding:28px;border-radius:4px;display:flex;flex-direction:column;justify-content:space-between}.testimonial-text{font-size:16px;line-height:1.75;color:var(--muted);margin-bottom:24px}.testimonial-author{border-top:1px solid var(--line);padding-top:17px}.author-name{font-size:17px;font-weight:800}.author-role{font-size:14px;color:var(--muted)}.author-context{font:500 12px var(--mono);color:var(--blue);margin-top:5px}#contact{background:var(--ink);color:white;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.contact-headline{font-size:clamp(41px,5.5vw,75px);font-weight:800;letter-spacing:-.075em;line-height:1.03}.contact-headline em{color:#b9c8ff}.contact-sub{margin-top:20px;color:#d3dce7;font-size:16px;max-width:480px}.contact-link{display:flex;justify-content:space-between;align-items:center;gap:13px;padding:20px 0;border-top:1px solid #526173;flex-wrap:wrap}.contact-link:last-child{border-bottom:1px solid #526173}.contact-link-name{font-weight:800;font-size:19px}.contact-link-detail{font-size:14px;color:#b9c8ff;overflow-wrap:anywhere}.contact-link:hover{color:#b9c8ff}footer{background:var(--ink);color:#d3dce7;display:flex;justify-content:space-between;gap:15px;padding:20px var(--gutter);border-top:1px solid #526173;font:400 12px/1.5 var(--mono)}.footer-avail{display:flex;gap:7px;align-items:center}.avail-dot{height:8px;width:8px;background:#66d7a0;border-radius:50%}.modal{border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:30px;width:min(690px,calc(100% - 32px));max-height:88vh;overflow:auto;color:var(--ink);box-shadow:0 20px 75px #101c3a55}.modal::backdrop{background:#14233ba0}.modal header{display:flex;justify-content:space-between;gap:18px;align-items:start}.modal h2{font-size:30px;letter-spacing:-.055em;line-height:1.15}.modal .close{font-size:27px;width:40px;height:40px;border:1px solid var(--line);background:white;border-radius:4px;flex-shrink:0}.modal .outcome{font-size:21px;color:var(--blue);font-weight:800;padding:18px 0;margin:7px 0 15px;border-bottom:1px solid var(--line)}.modal h3{font-size:18px;margin:15px 0 6px}.modal p{color:var(--muted)}.modal .fine{font-size:13px;border-top:1px solid var(--line);margin-top:20px;padding-top:14px}.no-scroll{overflow:hidden}
+@media(min-width:1500px){section:not(#hero){padding-left:max(var(--gutter),calc((100vw - 1320px)/2));padding-right:max(var(--gutter),calc((100vw - 1320px)/2))}}
+@media(max-width:1050px){#hero{gap:32px}.hero-name{font-size:clamp(70px,11vw,116px)}.cover{min-height:450px;padding:22px}.impact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.node{font-size:11px}#about{gap:35px}.tl-item{grid-template-columns:170px 1fr;gap:22px}}
+@media(max-width:760px){nav{height:62px;gap:14px}.nav-logo{font-size:19px}.nav-toggle{display:block;background:none;border:1px solid var(--line);padding:7px 12px;border-radius:4px;color:var(--ink);font-size:14px;margin-left:auto}.nav-cta{font-size:12px;padding:8px 11px}.nav-links{display:none;position:absolute;left:0;right:0;top:62px;background:var(--paper);padding:14px var(--gutter);border-bottom:1px solid var(--line);flex-wrap:wrap;gap:16px}.nav-links.open{display:flex}#hero{padding-top:38px;padding-bottom:42px;grid-template-columns:1fr;gap:28px}.hero-name{font-size:clamp(84px,17vw,126px)}.hero-tagline{font-size:16px;margin-top:24px}.hero-stats{gap:8px}.stat-num{font-size:32px}.stat-label{font-size:12px}.cover{min-height:0;box-shadow:6px 6px 0 #dce0ea}.cover-title{font-size:56px;margin:18px 0}.cover-title br{display:none}.cover-links a{padding:9px 0;font-size:14px}.cover-top{font-size:12px}section:not(#hero){padding-top:45px;padding-bottom:45px}#about,#awards,#contact{grid-template-columns:1fr;gap:20px}#about .section-index{margin-bottom:0}#about .section-title br{display:none}.tl-item{grid-template-columns:1fr;gap:8px;padding:22px 0}.tl-role{font-size:22px}.impact-cell{padding:20px 13px;min-height:175px}.impact-num{font-size:36px}.impact-label{font-size:14px}.impact-source{font-size:11px}.project-grid,.work-grid,.testimonials-grid{grid-template-columns:1fr;gap:16px}.visual{min-height:180px}.cardbody{padding:18px}.cardbody h3{font-size:22px}.award-item{grid-template-columns:82px 1fr;gap:12px}.testimonial-card{padding:20px}.contact-link-detail{font-size:12px}footer{flex-wrap:wrap}.modal{padding:20px}.modal h2{font-size:25px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-  #cursor { position: fixed; width: 8px; height: 8px; background: var(--accent); border-radius: 50%; pointer-events: none; z-index: 9999; transform: translate(-50%,-50%); }
-  #cursor-ring { position: fixed; width: 36px; height: 36px; border: 1px solid rgba(200,169,110,0.35); border-radius: 50%; pointer-events: none; z-index: 9998; transform: translate(-50%,-50%); transition: all 0.18s cubic-bezier(.23,1,.32,1); }
-  body:has(a:hover) #cursor-ring, body:has(button:hover) #cursor-ring { width: 52px; height: 52px; border-color: var(--accent); }
+/* Unified industry experience visuals, with consistent height across the desktop grid. */
+.visual,.visual.b,.visual.c,.visual.d{background:#e5eaf9}
+.visual{height:255px;min-height:255px;flex-shrink:0}
+.bar-track{background:#ced7ec}.bar-fill{background:#9cb0e8}.bar-fill.after{background:#2447c5}
+.chart-big{color:#2447c5}.chart-big span{color:#465571}
+.mini-board{border-color:#bfc9da}.mini-row{border-color:#dce2f0}.mini-box{color:#2447c5}
+@media(max-width:760px){.visual{height:auto;min-height:230px}}
+@media(min-width:761px) and (max-width:1050px){.visual{height:280px;min-height:280px}}
 
-  body::before { content:''; position:fixed; inset:0; background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E"); opacity:0.028; pointer-events:none; z-index:9997; }
-
-  /* NAV */
-  nav { position:fixed; top:0; left:0; right:0; z-index:100; display:flex; align-items:center; justify-content:space-between; padding:24px 48px; border-bottom:1px solid transparent; transition:border-color 0.3s,background 0.3s,backdrop-filter 0.3s; }
-  nav.scrolled { border-color:var(--line); background:rgba(12,12,11,0.88); backdrop-filter:blur(16px); }
-  .nav-logo { font-family:var(--serif); font-size:18px; color:var(--text); text-decoration:none; letter-spacing:-0.02em; }
-  .nav-links { display:flex; gap:36px; list-style:none; }
-  .nav-links a { font-size:12px; color:var(--text2); text-decoration:none; letter-spacing:0.08em; text-transform:uppercase; transition:color 0.2s; font-weight:400; }
-  .nav-links a:hover { color:var(--accent); }
-  /* FIX 1: Let's Connect button opens LinkedIn */
-  .nav-cta { font-size:11px; font-weight:500; color:var(--accent); text-decoration:none; letter-spacing:0.1em; text-transform:uppercase; border:1px solid rgba(200,169,110,0.3); padding:8px 20px; border-radius:2px; transition:all 0.2s; }
-  .nav-cta:hover { background:var(--accent); color:var(--bg); }
-
-  /* HERO */
-  #hero { min-height:100vh; display:grid; grid-template-columns:1fr 1fr; position:relative; overflow:hidden; }
-  .hero-left { padding:160px 48px 80px; display:flex; flex-direction:column; justify-content:center; position:relative; z-index:2; }
-  .hero-eyebrow { font-family:var(--mono); font-size:11px; color:var(--accent); letter-spacing:0.18em; text-transform:uppercase; margin-bottom:28px; opacity:0; animation:fadeUp 0.8s 0.2s forwards; display:flex; align-items:center; gap:12px; }
-  .hero-eyebrow::before { content:''; display:block; width:32px; height:1px; background:var(--accent); }
-  .hero-name { font-family:var(--serif); font-size:clamp(52px,7vw,88px); line-height:1.0; letter-spacing:-0.03em; color:var(--text); opacity:0; animation:fadeUp 0.8s 0.4s forwards; }
-  .hero-name em { font-style:italic; color:var(--accent); }
-  .hero-tagline { margin-top:28px; font-size:17px; color:var(--text2); font-weight:300; max-width:420px; line-height:1.65; opacity:0; animation:fadeUp 0.8s 0.6s forwards; }
-  .hero-tagline strong { color:var(--text); font-weight:400; }
-  .hero-actions { margin-top:48px; display:flex; gap:16px; align-items:center; opacity:0; animation:fadeUp 0.8s 0.8s forwards; }
-  .btn-primary { background:var(--accent); color:var(--bg); font-family:var(--sans); font-size:12px; font-weight:500; letter-spacing:0.08em; text-transform:uppercase; padding:14px 28px; border:none; border-radius:2px; text-decoration:none; cursor:none; transition:background 0.2s,transform 0.2s; display:inline-block; }
-  .btn-primary:hover { background:var(--accent2); transform:translateY(-1px); }
-  .btn-ghost { color:var(--text2); font-size:12px; letter-spacing:0.08em; text-transform:uppercase; text-decoration:none; display:flex; align-items:center; gap:8px; transition:color 0.2s; cursor:none; }
-  .btn-ghost:hover { color:var(--text); }
-  .btn-ghost svg { transition:transform 0.2s; }
-  .btn-ghost:hover svg { transform:translateX(4px); }
-  .hero-stats { margin-top:64px; display:flex; gap:48px; opacity:0; animation:fadeUp 0.8s 1s forwards; border-top:1px solid var(--line); padding-top:36px; }
-  .stat-num { font-family:var(--serif); font-size:36px; font-weight:600; color:var(--text); letter-spacing:-0.02em; line-height:1; }
-  .stat-num span { color:var(--accent); }
-  .stat-label { font-size:11px; color:var(--text3); letter-spacing:0.07em; text-transform:uppercase; margin-top:6px; }
-  .hero-right { position:relative; display:flex; align-items:center; justify-content:center; }
-  .hero-graphic { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; }
-  .hero-circle { width:480px; height:480px; border:1px solid var(--line); border-radius:50%; position:absolute; animation:spin 40s linear infinite; }
-  .hero-circle:nth-child(2) { width:340px; height:340px; border-color:rgba(200,169,110,0.1); animation-direction:reverse; animation-duration:28s; }
-  .hero-circle:nth-child(3) { width:200px; height:200px; border-color:rgba(200,169,110,0.18); animation-duration:16s; }
-  .center-badge { width:108px; height:108px; border:1px solid rgba(200,169,110,0.3); border-radius:50%; display:flex; align-items:center; justify-content:center; flex-direction:column; background:rgba(200,169,110,0.05); position:relative; z-index:2; text-align:center; gap:2px; }
-  .center-badge-line1 { font-family:var(--serif); font-size:15px; color:var(--accent); line-height:1.3; }
-  /* FIX 3: removed GCC from badge */
-  .center-badge-line2 { font-family:var(--mono); font-size:9px; color:var(--text3); letter-spacing:0.1em; text-transform:uppercase; margin-top:5px; }
-  .hero-scroll-indicator { position:absolute; bottom:40px; left:48px; display:flex; align-items:center; gap:12px; font-family:var(--mono); font-size:10px; color:var(--text3); letter-spacing:0.12em; text-transform:uppercase; opacity:0; animation:fadeUp 0.8s 1.4s forwards; }
-  .scroll-line { width:40px; height:1px; background:var(--text3); position:relative; overflow:hidden; }
-  .scroll-line::after { content:''; position:absolute; top:0; left:-100%; width:100%; height:100%; background:var(--accent); animation:scrollLine 2s ease-in-out infinite; }
-
-  /* ABOUT */
-  #about { display:grid; grid-template-columns:200px 1fr 1fr; padding:120px 48px; border-bottom:1px solid var(--line); }
-  .section-index { font-family:var(--mono); font-size:11px; color:var(--text3); letter-spacing:0.12em; padding-top:4px; }
-  .section-title { font-family:var(--serif); font-size:clamp(30px,4vw,46px); letter-spacing:-0.02em; line-height:1.1; color:var(--text); padding-right:60px; }
-  .section-title em { color:var(--accent); font-style:italic; }
-  .about-body { font-size:15px; color:var(--text2); line-height:1.8; }
-  .about-body p+p { margin-top:20px; }
-  .about-body strong { color:var(--text); font-weight:400; }
-
-  /* JOURNEY */
-  #journey { padding:120px 48px; border-bottom:1px solid var(--line); }
-  .journey-header { display:grid; grid-template-columns:200px 1fr; margin-bottom:72px; }
-  .timeline { margin-left:200px; position:relative; }
-  .timeline::before { content:''; position:absolute; left:0; top:0; bottom:0; width:1px; background:var(--line); }
-  .tl-item { display:grid; grid-template-columns:160px 1fr; gap:40px; padding:40px 0; border-bottom:1px solid var(--line); position:relative; }
-  .tl-item:last-child { border-bottom:none; }
-  .tl-item::before { content:''; position:absolute; left:-4px; top:48px; width:8px; height:8px; border-radius:50%; background:var(--bg3); border:1px solid var(--text3); transition:background 0.3s,border-color 0.3s; }
-  .tl-item:hover::before { background:var(--accent); border-color:var(--accent); }
-  .tl-year { font-family:var(--mono); font-size:11px; color:var(--text3); letter-spacing:0.08em; padding-top:4px; padding-left:20px; line-height:1.6; }
-  .tl-current { font-family:var(--mono); font-size:9px; color:var(--accent); letter-spacing:0.1em; text-transform:uppercase; display:flex; align-items:center; gap:6px; margin-top:8px; }
-  .tl-current::before { content:''; width:5px; height:5px; background:#4caf7d; border-radius:50%; animation:pulse 2.5s ease-in-out infinite; }
-  .tl-role { font-family:var(--serif); font-size:20px; color:var(--text); letter-spacing:-0.01em; margin-bottom:4px; }
-  .tl-company { font-size:13px; color:var(--accent); letter-spacing:0.04em; margin-bottom:14px; font-weight:400; }
-  .tl-desc { font-size:14px; color:var(--text2); line-height:1.7; max-width:560px; }
-  .tl-tags { display:flex; gap:8px; flex-wrap:wrap; margin-top:14px; }
-  .tag { font-family:var(--mono); font-size:9px; color:var(--text3); border:1px solid var(--line2); padding:4px 10px; letter-spacing:0.08em; text-transform:uppercase; border-radius:2px; transition:color 0.2s,border-color 0.2s; }
-  .tl-item:hover .tag { color:var(--accent); border-color:rgba(200,169,110,0.3); }
-
-  /* IMPACT */
-  #impact { padding:120px 48px; border-bottom:1px solid var(--line); }
-  .impact-header { display:grid; grid-template-columns:200px 1fr; margin-bottom:64px; }
-  .impact-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line); border:1px solid var(--line); }
-  .impact-cell { background:var(--bg); padding:40px 32px; transition:background 0.3s; position:relative; overflow:hidden; }
-  .impact-cell::after { content:''; position:absolute; bottom:0; left:0; width:0; height:1px; background:var(--accent); transition:width 0.4s cubic-bezier(.23,1,.32,1); }
-  .impact-cell:hover { background:var(--bg2); }
-  .impact-cell:hover::after { width:100%; }
-  .impact-num { font-family:var(--serif); font-size:44px; font-weight:600; color:var(--text); letter-spacing:-0.03em; line-height:1; margin-bottom:8px; }
-  .impact-num span { color:var(--accent); }
-  .impact-label { font-size:13px; color:var(--text2); line-height:1.5; }
-  .impact-source { font-family:var(--mono); font-size:9px; color:var(--text3); letter-spacing:0.1em; text-transform:uppercase; margin-top:16px; }
-
-  /* WORK — FIX 7: split into Experience + Case Studies */
-  #work { padding:120px 48px; border-bottom:1px solid var(--line); }
-  .work-header { display:grid; grid-template-columns:200px 1fr; margin-bottom:64px; }
-  .work-section-label { font-family:var(--mono); font-size:10px; color:var(--text3); letter-spacing:0.16em; text-transform:uppercase; margin-bottom:24px; display:flex; align-items:center; gap:14px; }
-  .work-section-label::after { content:''; flex:1; height:1px; background:var(--line); }
-  .work-section-gap { height:64px; }
-
-  .work-grid { display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line); border:1px solid var(--line); }
-  /* Experience cards — no arrow, not clickable-styled */
-  .exp-card { background:var(--bg); padding:40px; position:relative; overflow:hidden; transition:background 0.3s; display:block; text-decoration:none; }
-  .exp-card:hover { background:var(--bg2); }
-  .exp-card::after { content:''; position:absolute; bottom:0; left:0; width:0; height:1px; background:var(--accent); transition:width 0.4s cubic-bezier(.23,1,.32,1); }
-  .exp-card:hover::after { width:100%; }
-  /* Case study cards — have arrow, open link */
-  .cs-card { background:var(--bg); padding:40px; position:relative; overflow:hidden; transition:background 0.3s; cursor:none; text-decoration:none; display:block; }
-  .cs-card:hover { background:var(--bg2); }
-  .cs-card::after { content:''; position:absolute; bottom:0; left:0; width:0; height:1px; background:var(--accent); transition:width 0.4s cubic-bezier(.23,1,.32,1); }
-  .cs-card:hover::after { width:100%; }
-  .work-card-num { font-family:var(--mono); font-size:11px; color:var(--text3); letter-spacing:0.1em; margin-bottom:20px; }
-  .work-card-type { display:inline-block; font-family:var(--mono); font-size:9px; color:var(--accent); border:1px solid rgba(200,169,110,0.3); padding:3px 9px; letter-spacing:0.12em; text-transform:uppercase; border-radius:2px; margin-bottom:14px; }
-  .work-card-title { font-family:var(--serif); font-size:20px; color:var(--text); letter-spacing:-0.01em; line-height:1.25; margin-bottom:12px; }
-  .work-card-desc { font-size:13px; color:var(--text2); line-height:1.65; padding-bottom:8px; }
-  .work-card-arrow { position:absolute; bottom:28px; right:28px; width:34px; height:34px; border:1px solid var(--line2); border-radius:50%; display:flex; align-items:center; justify-content:center; transition:all 0.3s; }
-  .cs-card:hover .work-card-arrow { background:var(--accent); border-color:var(--accent); }
-  .cs-card:hover .work-card-arrow svg { stroke:var(--bg); }
-
-  /* Featured exp card — full width */
-  .exp-card.featured { grid-column:1/-1; display:grid; grid-template-columns:1fr 1fr; gap:72px; align-items:center; background:var(--bg2); padding:60px; }
-  .exp-card.featured:hover { background:var(--bg3); }
-  .featured-label { font-family:var(--mono); font-size:9px; color:var(--accent); letter-spacing:0.2em; text-transform:uppercase; margin-bottom:18px; display:flex; align-items:center; gap:10px; }
-  .featured-label::before { content:''; width:20px; height:1px; background:var(--accent); }
-  .featured-title { font-family:var(--serif); font-size:30px; color:var(--text); letter-spacing:-0.02em; line-height:1.15; margin-bottom:18px; }
-  .featured-desc { font-size:14px; color:var(--text2); line-height:1.75; }
-  .featured-metrics { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
-  .metric-box { border:1px solid var(--line); padding:22px; border-radius:4px; background:var(--bg); transition:border-color 0.3s; }
-  .exp-card.featured:hover .metric-box { border-color:rgba(200,169,110,0.2); }
-  .metric-value { font-family:var(--serif); font-size:28px; color:var(--text); letter-spacing:-0.02em; margin-bottom:4px; }
-  .metric-value span { color:var(--accent); }
-  .metric-label { font-size:11px; color:var(--text3); letter-spacing:0.04em; line-height:1.4; }
-
-  /* AWARDS */
-  #awards { padding:100px 48px; border-bottom:1px solid var(--line); display:grid; grid-template-columns:200px 1fr; }
-  .awards-list { display:flex; flex-direction:column; }
-  .award-item { display:grid; grid-template-columns:120px 1fr; gap:40px; padding:28px 0; border-bottom:1px solid var(--line); }
-  .award-item:first-child { border-top:1px solid var(--line); }
-  .award-year { font-family:var(--mono); font-size:11px; color:var(--text3); letter-spacing:0.08em; padding-top:3px; }
-  .award-name { font-family:var(--serif); font-size:18px; color:var(--text); letter-spacing:-0.01em; margin-bottom:4px; }
-  .award-desc { font-size:13px; color:var(--text2); }
-
-  /* TESTIMONIALS — FIX 8: two full testimonials */
-  #testimonial { padding:120px 48px; border-bottom:1px solid var(--line); }
-  .testimonial-header { display:grid; grid-template-columns:200px 1fr; margin-bottom:72px; }
-  .testimonials-grid { display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line); border:1px solid var(--line); }
-  .testimonial-card { background:var(--bg); padding:48px 44px; position:relative; }
-  .testimonial-card::before { content:'\201C'; font-family:var(--serif); font-size:80px; color:rgba(200,169,110,0.1); position:absolute; top:24px; left:32px; line-height:1; }
-  .testimonial-text { font-family:var(--serif); font-size:16px; color:var(--text); line-height:1.7; letter-spacing:-0.01em; margin-bottom:32px; position:relative; z-index:1; }
-  .testimonial-author { display:flex; flex-direction:column; gap:4px; border-top:1px solid var(--line); padding-top:24px; }
-  .author-name { font-size:14px; color:var(--text); font-weight:400; }
-  .author-role { font-family:var(--mono); font-size:10px; color:var(--text3); letter-spacing:0.08em; }
-  .author-context { font-family:var(--mono); font-size:9px; color:var(--accent); letter-spacing:0.08em; margin-top:2px; }
-
-  /* CONTACT */
-  #contact { padding:120px 48px; display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center; }
-  .contact-headline { font-family:var(--serif); font-size:clamp(38px,5vw,68px); line-height:1.05; letter-spacing:-0.03em; color:var(--text); }
-  .contact-headline em { color:var(--accent); font-style:italic; }
-  /* FIX 9: updated copy */
-  .contact-sub { margin-top:24px; font-size:15px; color:var(--text2); max-width:380px; line-height:1.7; }
-  .contact-links { display:flex; flex-direction:column; }
-  .contact-link { display:flex; align-items:center; justify-content:space-between; padding:22px 0; border-bottom:1px solid var(--line); text-decoration:none; transition:padding-left 0.3s; cursor:none; }
-  .contact-link:first-child { border-top:1px solid var(--line); }
-  .contact-link:hover { padding-left:12px; }
-  .contact-link-name { font-family:var(--serif); font-size:19px; color:var(--text); letter-spacing:-0.01em; }
-  .contact-link-detail { font-family:var(--mono); font-size:10px; color:var(--text3); letter-spacing:0.06em; }
-  .contact-link:hover .contact-link-name { color:var(--accent); }
-
-  footer { padding:28px 48px; border-top:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; }
-  .footer-copy { font-family:var(--mono); font-size:10px; color:var(--text3); letter-spacing:0.06em; }
-  .footer-avail { display:flex; align-items:center; gap:8px; font-family:var(--mono); font-size:10px; color:var(--text3); letter-spacing:0.06em; }
-  .avail-dot { width:6px; height:6px; background:#4caf7d; border-radius:50%; animation:pulse 2.5s ease-in-out infinite; }
-
-  @keyframes fadeUp { from{opacity:0;transform:translateY(24px)} to{opacity:1;transform:translateY(0)} }
-  @keyframes spin { to{transform:rotate(360deg)} }
-  @keyframes scrollLine { 0%{left:-100%} 50%{left:0%} 100%{left:100%} }
-  @keyframes pulse { 0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(76,175,125,0.5)} 50%{opacity:0.8;box-shadow:0 0 0 4px rgba(76,175,125,0)} }
-
-  .reveal { opacity:0; transform:translateY(32px); transition:opacity 0.7s cubic-bezier(.23,1,.32,1),transform 0.7s cubic-bezier(.23,1,.32,1); }
-  .reveal.visible { opacity:1; transform:translateY(0); }
-  .reveal-delay-1 { transition-delay:0.1s; }
-  .reveal-delay-2 { transition-delay:0.2s; }
-  .reveal-delay-3 { transition-delay:0.3s; }
-
-  @media (max-width:960px) {
-    nav { padding:20px 24px; }
-    .nav-links { display:none; }
-    #hero { grid-template-columns:1fr; }
-    .hero-right { display:none; }
-    .hero-left { padding:140px 24px 80px; }
-    #about { grid-template-columns:1fr; gap:32px; padding:80px 24px; }
-    .section-title { padding-right:0; }
-    #journey { padding:80px 24px; }
-    .journey-header { grid-template-columns:1fr; gap:16px; margin-bottom:48px; }
-    .timeline { margin-left:0; }
-    .tl-item { grid-template-columns:1fr; gap:12px; }
-    .tl-year { padding-left:20px; }
-    #impact { padding:80px 24px; }
-    .impact-header { grid-template-columns:1fr; gap:16px; margin-bottom:40px; }
-    .impact-grid { grid-template-columns:1fr 1fr; }
-    #work { padding:80px 24px; }
-    .work-header { grid-template-columns:1fr; gap:16px; margin-bottom:40px; }
-    .work-grid { grid-template-columns:1fr; }
-    .exp-card.featured { grid-template-columns:1fr; gap:40px; }
-    #awards { padding:80px 24px; grid-template-columns:1fr; gap:32px; }
-    #testimonial { padding:80px 24px; }
-    .testimonial-header { grid-template-columns:1fr; gap:16px; margin-bottom:48px; }
-    .testimonials-grid { grid-template-columns:1fr; }
-    #contact { padding:80px 24px; grid-template-columns:1fr; }
-    footer { flex-direction:column; gap:12px; padding:24px; text-align:center; }
-  }
-</style>
- <script type="text/javascript">
+</style><script type="text/javascript">
     (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
         t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "zxj3vgsbb7");
-</script>
-</head>
-<body>
+</script></head><body>
 
-<div id="cursor"></div>
-<div id="cursor-ring"></div>
+
 
 <!-- FIX 1: "Let's Connect" opens LinkedIn -->
 <nav id="navbar">
   <a href="#hero" class="nav-logo">Shivam Gupta</a>
-  <ul class="nav-links">
+  <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button><ul id="nav-menu" class="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#journey">Journey</a></li>
     <li><a href="#impact">Impact</a></li>
     <li><a href="#work">Work</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
-  <a href="https://www.linkedin.com/in/guptashivam2552/" target="_blank" class="nav-cta">Let's Connect</a>
+  <a href="https://www.linkedin.com/in/guptashivam2552/" target="_blank" rel="noopener noreferrer" class="nav-cta">Let's Connect</a>
 </nav>
 
 <!-- HERO -->
@@ -269,7 +51,7 @@
     </p>
     <div class="hero-actions">
       <a href="#impact" class="btn-primary">See the Numbers</a>
-      <a href="https://www.linkedin.com/in/guptashivam2552/" target="_blank" class="btn-ghost">
+      <a href="https://www.linkedin.com/in/guptashivam2552/" target="_blank" rel="noopener noreferrer" class="btn-ghost">
         Let's Connect
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
       </a>
@@ -294,14 +76,13 @@
     </div>
   </div>
   <div class="hero-right">
-    <div class="hero-graphic">
-      <div class="hero-circle"></div>
-      <div class="hero-circle"></div>
-      <div class="hero-circle"></div>
-      <!-- FIX 3: Dubai · India, no GCC -->
-      <div class="center-badge">
-        <div class="center-badge-line1">PM &amp;<br>Builder</div>
-        <div class="center-badge-line2">Dubai · India</div>
+    <div class="cover">
+      <div class="cover-top"><span>Dubai · India</span><span class="cover-mark">SG</span></div>
+      <div class="cover-title">PM &amp;<br>Builder<span>.</span></div>
+      <div class="cover-links">
+        <a href="#work"><span>AI &amp; platforms</span><span>↘</span></a>
+        <a href="#work"><span>Consumer products</span><span>↘</span></a>
+        <a href="#impact"><span>Business impact</span><span>↘</span></a>
       </div>
     </div>
   </div>
@@ -425,107 +206,46 @@
     <div class="section-title reveal reveal-delay-1">Experience &amp;<br><em>Case Studies.</em></div>
   </div>
 
-  <!-- Industry Experience -->
-  <div class="work-section-label reveal">Industry Experience</div>
-  <div class="work-grid reveal reveal-delay-1">
-    <div class="exp-card featured">
-      <div>
-        <div class="featured-label">Current Role · Almosafer</div>
-        <div class="featured-title">MarTech Platform — Homepage, SEO &amp; Email Engine</div>
-        <div class="featured-desc">Owning growth surfaces for a 30M+ user OTA. Built a modular CMS Page Builder for rapid landing page creation, launched high-intent SEO facet pages, and scaled the email platform from scratch to 20M annual sends — with dynamic personalization on the roadmap.</div>
-        <div class="tl-tags" style="margin-top:18px;"><span class="tag">MarTech</span><span class="tag">CMS</span><span class="tag">SEO</span><span class="tag">Email Platform</span><span class="tag">Growth</span></div>
-      </div>
-      <div class="featured-metrics">
-        <div class="metric-box"><div class="metric-value">12<span>M</span></div><div class="metric-label">Annual users through homepage</div></div>
-        <div class="metric-box"><div class="metric-value">40<span>%</span></div><div class="metric-label">GBV growth contribution</div></div>
-        <div class="metric-box"><div class="metric-value">20<span>M</span></div><div class="metric-label">Annual emails scaled</div></div>
-        <div class="metric-box"><div class="metric-value">70<span>%</span></div><div class="metric-label">Faster campaign deployment</div></div>
-      </div>
-    </div>
-    <div class="exp-card featured">
-      <div>
-       <div class="featured-label">Past Role · Deloitte</div>
-       <div class="featured-title">IOps — Smart Factory AI Platform</div>
-       <div class="featured-desc">B2B SaaS for enterprise manufacturing intelligence. As Product Manager, I owned the full roadmap across 8 modules including Predictive Maintenance, Digital Twin, and the GenCI AI Assistant. Shipped a knowledge-graph LLM and drove 70% sales demo conversion.</div>
-       <div class="tl-tags" style="margin-top:18px;"><span class="tag">GenAI</span><span class="tag">B2B SaaS</span><span class="tag">Smart Factory</span><span class="tag">Roadmap</span><span class="tag">Enterprise</span></div>
-      </div>
-      <div class="featured-metrics">
-        <div class="metric-box"><div class="metric-value">95<span>%</span></div><div class="metric-label">GenAI chatbot accuracy</div></div>
-        <div class="metric-box"><div class="metric-value">$8<span>M</span></div><div class="metric-label">Annual influenced revenue</div></div>
-        <div class="metric-box"><div class="metric-value">70<span>%</span></div><div class="metric-label">Sales demo conversion</div></div>
-        <div class="metric-box"><div class="metric-value">85<span>%</span></div><div class="metric-label">Roadmap execution rate</div></div>
-      </div>
-    </div>
-  </div>
-
- 
-  <!--  <a href="https://www.almosafer.com" target="_blank" class="exp-card featured"> 
-   
-      <div class="exp-card featured">
-        <div class="featured-label">Current Role · Almosafer</div>
-        <div class="featured-title">MarTech Platform — Homepage, SEO &amp; Email Engine</div>
-        <div class="featured-desc">Owning growth surfaces for a 30M+ user OTA. Built a modular CMS Page Builder for rapid landing page creation, launched high-intent SEO facet pages, and scaled the email platform from scratch to 20M annual sends — with dynamic personalization on the roadmap.</div>
-        <div class="tl-tags" style="margin-top:18px;"><span class="tag">MarTech</span><span class="tag">CMS</span><span class="tag">SEO</span><span class="tag">Email Platform</span><span class="tag">Growth</span></div>
-      </div>
-      <div class="featured-metrics">
-        <div class="metric-box"><div class="metric-value">12<span>M</span></div><div class="metric-label">Annual users through homepage</div></div>
-        <div class="metric-box"><div class="metric-value">40<span>%</span></div><div class="metric-label">GBV growth contribution</div></div>
-        <div class="metric-box"><div class="metric-value">20<span>M</span></div><div class="metric-label">Annual emails scaled</div></div>
-        <div class="metric-box"><div class="metric-value">70<span>%</span></div><div class="metric-label">Faster campaign deployment</div></div>
-      </div>
-   </a> 
-    <div class="exp-card featured">
-      <div class="featured-label">Past Role · Deloitte</div>
-      <div class="featured-title">IOps — Smart Factory AI Platform</div>
-      <div class="featured-desc">B2B SaaS for enterprise manufacturing intelligence. As Product Manager, I owned the full roadmap across 8 modules including Predictive Maintenance, Digital Twin, and the GenCI AI Assistant. Shipped a knowledge-graph LLM and drove 70% sales demo conversion.</div>
-      <div class="tl-tags" style="margin-top:18px;"><span class="tag">GenAI</span><span class="tag">B2B SaaS</span><span class="tag">Smart Factory</span><span class="tag">Roadmap</span><span class="tag">Enterprise</span></div>
-    </div>
-    <div class="featured-metrics">
-      <div class="metric-box"><div class="metric-value">95<span>%</span></div><div class="metric-label">GenAI chatbot accuracy</div></div>
-      <div class="metric-box"><div class="metric-value">$8<span>M</span></div><div class="metric-label">Annual influenced revenue</div></div>
-      <div class="metric-box"><div class="metric-value">70<span>%</span></div><div class="metric-label">Sales demo conversion</div></div>
-      <div class="metric-box"><div class="metric-value">85<span>%</span></div><div class="metric-label">Roadmap execution rate</div></div>
-    </div>
-    <!--<a href="#" class="exp-card">
-      <div class="work-card-num">01</div>
-      <div class="work-card-type">AI Product · Deloitte</div>
-      <div class="work-card-title">IOps — Smart Factory Product Manager</div>
-      <div class="work-card-desc">B2B SaaS for enterprise manufacturing. Knowledge-graph LLM at 95% accuracy. $8M+ influenced revenue, 30+ plant manager interviews, 70% sales demo conversion. Won the Deloitte Applause Award for GenAI product excellence.</div>
-    </a> 
-  </div> -->
-
+  <div class="work-section-label">Industry Experience</div>
+<div class="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true">All work</button><button class="filter" data-filter="ai" aria-pressed="false">AI</button><button class="filter" data-filter="consumer" aria-pressed="false">Consumer</button><button class="filter" data-filter="platform" aria-pressed="false">Platform</button></div>
+<div class="project-grid">
+<article class="project-card" data-category="ai platform"><div class="visual"><small>Conceptual architecture</small><div class="diagram"><div class="node">User<br>question</div><span class="connector"></span><div class="node">Knowledge<br>graph</div><span class="connector"></span><div class="node">LLM +<br>context</div><span class="connector"></span><div class="node final">Grounded<br>answer</div></div><div class="visual-caption">Illustrative system flow, not a production screenshot</div></div><div class="cardbody"><div class="meta">Deloitte · AI product</div><h3>Making factory intelligence conversational</h3><p>Shipped a knowledge-graph contextual GenAI assistant for enterprise manufacturing, turning complex operational data into usable insights.</p><div class="card-foot"><b>95% chatbot accuracy</b><button data-case="ai">Read details</button></div></div></article>
+<article class="project-card" data-category="consumer"><div class="visual b"><small>Homepage engagement</small><div class="bar-visual"><div class="bar-line"><span>Before</span><div class="bar-track"><div class="bar-fill" style="width:65%"></div></div><b>65%</b></div><div class="bar-line"><span>After</span><div class="bar-track"><div class="bar-fill after" style="width:85%"></div></div><b>85%</b></div><div class="chart-big">+20pp <span>engagement improvement</span></div></div><div class="visual-caption">Before-and-after engagement metric</div></div><div class="cardbody"><div class="meta">Almosafer · Consumer product</div><h3>Turning the homepage into a better starting point</h3><p>Owned the homepage experience, improving discovery of product offerings while balancing commercial and cross-functional priorities.</p><div class="card-foot"><b>~12M homepage users</b><button data-case="home">Read details</button></div></div></article>
+<article class="project-card" data-category="platform"><div class="visual c"><small>External data onboarding</small><div class="diagram"><div class="node">External<br>systems</div><span class="connector"></span><div class="node final">Connect<br>API framework</div><span class="connector"></span><div class="node">IOps<br>platform</div></div><div class="visual-caption">Simplified conceptual integration flow</div></div><div class="cardbody"><div class="meta">Deloitte · Platform product</div><h3>Making third-party integrations repeatable</h3><p>Built a one-stop approach to external data onboarding for the Intelligent Operations platform, reducing integration effort at enterprise scale.</p><div class="card-foot"><b>80% reduction in onboarding</b><button data-case="connect">Read details</button></div></div></article>
+<article class="project-card" data-category="platform consumer"><div class="visual d"><small>Communication platform · Conceptual view</small><div class="mini-board"><div class="mini-head">Email engine</div><div class="mini-row"><span class="mini-box">✓</span><span>Template migration</span><span class="stat-pill">60+</span></div><div class="mini-row"><span class="mini-box">✓</span><span>Invoice email with attachment</span></div><div class="mini-row"><span class="mini-box">✓</span><span>Annual send scale</span><span class="stat-pill">~20M</span></div></div><div class="visual-caption">Illustrative capabilities, not production UI</div></div><div class="cardbody"><div class="meta">Almosafer · MarTech platform</div><h3>Scaling the infrastructure behind customer communication</h3><p>Modernised email capabilities across travel services, migrated templates and enabled richer transactional communication.</p><div class="card-foot"><b>~20M annual emails</b><button data-case="email">Read details</button></div></div></article>
+</div>
   <div class="work-section-gap"></div>
 
   <!-- Case Studies -->
-  <div class="work-section-label reveal">Case Studies</div>
+  <div class="work-section-label reveal">Independent Case Studies</div>
   <div class="work-grid reveal reveal-delay-1">
-    <a href="https://shivam--gupta.notion.site/Mudrex-Teardown-TPF-Sept-22-Top-5-a4a2e5f99d7d49389d928f0733b37efe?pvs=25" target="_blank" class="cs-card">
-      <div class="work-card-num">01</div>
+    <a href="https://shivam--gupta.notion.site/Mudrex-Teardown-TPF-Sept-22-Top-5-a4a2e5f99d7d49389d928f0733b37efe?pvs=25" target="_blank" rel="noopener noreferrer" class="cs-card">
+      
       <div class="work-card-type">Product Teardown · Top 5</div>
       <div class="work-card-title">Mudrex — Crypto Investing Teardown</div>
       <div class="work-card-desc">Deep teardown of UX, monetization, and growth loops. Ranked Top 5 in The Product Folks September '22 cohort.</div>
-      <div class="work-card-arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 11.5l9-9M4 2.5h7.5V10"/></svg></div>
+      
     </a>
-    <a href="https://shivam--gupta.notion.site/Roadmap-GTM-for-Freight-Procurement-Marketplace-0c24ea2efd76494099ea5010e152bfef?pvs=2" target="_blank" class="cs-card">
-      <div class="work-card-num">02</div>
+    <a href="https://shivam--gupta.notion.site/Roadmap-GTM-for-Freight-Procurement-Marketplace-0c24ea2efd76494099ea5010e152bfef?pvs=2" target="_blank" rel="noopener noreferrer" class="cs-card">
+      
       <div class="work-card-type">Strategy · GTM</div>
       <div class="work-card-title">Freight Procurement Marketplace — Roadmap &amp; GTM</div>
       <div class="work-card-desc">End-to-end product roadmap and go-to-market strategy. Target segments, pricing model, and phased launch sequencing for a B2B logistics platform.</div>
-      <div class="work-card-arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 11.5l9-9M4 2.5h7.5V10"/></svg></div>
+      
     </a>
-    <a href="https://shivam--gupta.notion.site/Monetisation-for-Meesho-59ae38a40c0a40029bfd2e8d73d3f6be?pvs=25" target="_blank" class="cs-card">
-      <div class="work-card-num">03</div>
+    <a href="https://shivam--gupta.notion.site/Monetisation-for-Meesho-59ae38a40c0a40029bfd2e8d73d3f6be?pvs=25" target="_blank" rel="noopener noreferrer" class="cs-card">
+      
       <div class="work-card-type">Monetisation Strategy</div>
       <div class="work-card-title">Meesho — Monetisation Framework</div>
       <div class="work-card-desc">Analysed Meesho's reseller marketplace and designed a monetisation model balancing supplier economics, seller incentives, and platform take-rate.</div>
-      <div class="work-card-arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 11.5l9-9M4 2.5h7.5V10"/></svg></div>
+      
     </a>
-    <a href="https://shivam--gupta.notion.site/PRD-and-User-Journey-for-CloudEagle-ai-205c0f91c0b5803b8e07d47add62d3e0?pvs=25" target="_blank" class="cs-card">
-      <div class="work-card-num">04</div>
+    <a href="https://shivam--gupta.notion.site/PRD-and-User-Journey-for-CloudEagle-ai-205c0f91c0b5803b8e07d47add62d3e0?pvs=25" target="_blank" rel="noopener noreferrer" class="cs-card">
+      
       <div class="work-card-type">PRD · User Research</div>
       <div class="work-card-title">CloudEagle.ai — PRD &amp; User Journey</div>
       <div class="work-card-desc">Full PRD and user journey for a SaaS spend management product. Personas, jobs-to-be-done, and feature specs for the core onboarding flow.</div>
-      <div class="work-card-arrow"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 11.5l9-9M4 2.5h7.5V10"/></svg></div>
+      
     </a>
   </div>
 </section>
@@ -605,7 +325,7 @@
       <span class="contact-link-name">Email</span>
       <span class="contact-link-detail">gupta.shivam.2552@gmail.com</span>
     </a>
-    <a href="https://www.linkedin.com/in/guptashivam2552/" target="_blank" class="contact-link">
+    <a href="https://www.linkedin.com/in/guptashivam2552/" target="_blank" rel="noopener noreferrer" class="contact-link">
       <span class="contact-link-name">LinkedIn</span>
       <span class="contact-link-detail">linkedin.com/in/guptashivam2552</span>
     </a>
@@ -617,21 +337,19 @@
   <div class="footer-avail"><div class="avail-dot"></div>Open to opportunities</div>
 </footer>
 
-<script>
-  const cursor = document.getElementById('cursor');
-  const ring = document.getElementById('cursor-ring');
-  let mx=0,my=0,rx=0,ry=0;
-  document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;});
-  (function tick(){
-    cursor.style.left=mx+'px';cursor.style.top=my+'px';
-    rx+=(mx-rx)*0.12;ry+=(my-ry)*0.12;
-    ring.style.left=rx+'px';ring.style.top=ry+'px';
-    requestAnimationFrame(tick);
-  })();
-  const nav=document.getElementById('navbar');
-  window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',window.scrollY>60));
-  const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');}),{threshold:0.1});
-  document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
-</script>
-</body>
-</html>
+<dialog class="modal" id="case-dialog" aria-labelledby="modal-title"><header><div><div class="meta" id="modal-meta"></div><h2 id="modal-title"></h2></div><button class="close" aria-label="Close project details">×</button></header><div class="outcome" id="modal-outcome"></div><h3>The problem</h3><p id="modal-problem"></p><h3>My approach</h3><p id="modal-approach"></p><h3>What changed</h3><p id="modal-impact"></p><p class="fine">Project visuals are illustrative summaries of professional work, not screenshots of internal systems.</p></dialog><script>const cases={
+ai:{meta:"Deloitte · AI product",title:"Making factory intelligence conversational",outcome:"95% GenAI chatbot accuracy",label:"AI quality",short:"Making industrial data conversational.",desc:"A knowledge graph–grounded GenAI assistant for manufacturing users.",problem:"Plant managers needed a more effective way to get answers from complex manufacturing information.",approach:"Led product discovery and shipped a GenAI chatbot integrating LLM responses with knowledge graph context on the IOps platform.",impact:"Reported chatbot accuracy reached 95%. The initiative received a Deloitte Applause Award in April 2024."},
+home:{meta:"Almosafer · Consumer product",title:"Turning the homepage into a better starting point",outcome:"65% to 85% engagement (+20 percentage points)",label:"Discovery and engagement",short:"Helping users discover travel products.",desc:"A homepage experience serving around 12 million annual users.",problem:"The homepage needed to better connect users with travel offerings and improve engagement.",approach:"Owned homepage product requirements and delivery, tracking product-page entrances and card interactions while aligning stakeholder priorities.",impact:"Reported homepage engagement improved from 65% to 85%."},
+connect:{meta:"Deloitte · Platform product",title:"Making third-party integrations repeatable",outcome:"80% reduction in third-party data onboarding effort",label:"Integration efficiency",short:"Reducing complexity in external data onboarding.",desc:"A one-stop API-first integration approach for an enterprise SaaS platform.",problem:"Onboarding third-party operational data to Intelligent Operations required substantial integration effort.",approach:"Owned product requirements for Connect, a one-stop external data onboarding solution using an API-first framework.",impact:"Reported third-party data onboarding effort reduced by 80%."},
+email:{meta:"Almosafer · MarTech platform",title:"Scaling customer communication infrastructure",outcome:"Approximately 20 million annual emails",label:"Platform scale",short:"Modernising customer communications.",desc:"A scaled email engine across travel services.",problem:"Ad hoc email sends and existing tool limitations made richer transactional communications difficult.",approach:"Led email infrastructure evolution and template migration, including an invoice email with attachment and cross-sell.",impact:"The platform scaled to approximately 20 million annual emails and migrated 60+ templates."}
+};
+
+const dialog=document.getElementById("case-dialog");let priorFocus;
+function openCase(id){const c=cases[id];priorFocus=document.activeElement;for(const k of ["meta","title","outcome","problem","approach","impact"])document.getElementById("modal-"+k).textContent=c[k];dialog.showModal();document.body.classList.add("no-scroll")}
+document.querySelectorAll("[data-case]").forEach(b=>b.addEventListener("click",()=>openCase(b.dataset.case)));
+dialog.querySelector(".close").addEventListener("click",()=>dialog.close());
+dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close()});
+dialog.addEventListener("close",()=>{document.body.classList.remove("no-scroll");priorFocus?.focus()});
+const filters=document.querySelectorAll("[data-filter]");filters.forEach(b=>b.addEventListener("click",()=>{filters.forEach(f=>{f.classList.toggle("active",f===b);f.setAttribute("aria-pressed",String(f===b))});document.querySelectorAll(".project-card").forEach(card=>card.hidden=b.dataset.filter!=="all"&&!card.dataset.category.split(" ").includes(b.dataset.filter))}));
+const mobile=document.querySelector(".nav-toggle"); mobile.addEventListener("click",()=>{const open=mobile.getAttribute("aria-expanded")==="true";mobile.setAttribute("aria-expanded",String(!open));document.querySelector(".nav-links").classList.toggle("open",!open)});document.querySelectorAll(".nav-links a").forEach(a=>a.addEventListener("click",()=>{mobile.setAttribute("aria-expanded","false");document.querySelector(".nav-links").classList.remove("open")}));
+</script></body></html>
