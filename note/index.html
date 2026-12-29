@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2447c5">
+<title>Drop me a note. | Shivam Gupta</title>
+<meta name="description" content="Send Shivam Gupta a private note. Feedback, a question, an idea, or just a hello. No name or email required.">
+<meta property="og:title" content="Drop me a note. — Shivam Gupta">
+<meta property="og:description" content="An idea, a question, or just a hello. Send me a note without adding your name or email.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guptashivam2552.github.io/note/">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://guptashivam2552.github.io/note/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#f8f7f3;--ink:#1b2737;--blue:#2447c5;--muted:#506071;--line:#d9dce1;--sans:Manrope,system-ui,sans-serif;--mono:"IBM Plex Mono",monospace}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:var(--paper);color:var(--ink);padding:24px 20px;font:500 16px/1.55 var(--sans)}
+main{width:100%;max-width:520px}
+.note-card{background:white;border:1px solid #cbd2dd;border-radius:10px;overflow:hidden;box-shadow:7px 7px 0 #dce0ea}
+.card-top{background-color:var(--blue);background-image:linear-gradient(#ffffff12 1px,transparent 1px),linear-gradient(90deg,#ffffff12 1px,transparent 1px);background-size:54px 54px;color:white;padding:28px 30px 30px}
+.recipient{display:flex;align-items:center;justify-content:space-between;gap:12px;font:500 13px/1.4 var(--mono);color:#e0e8ff;margin-bottom:24px}
+.recipient-mark{font-size:19px;line-height:1;font-family:var(--sans);color:#fff}
+h1{font-size:clamp(42px,9.8vw,64px);font-weight:800;line-height:1.02;letter-spacing:-.075em;margin:0 0 14px}
+h1 span{color:#ffcd87}
+.intro{font-size:15px;max-width:360px;margin:0;color:#f2f5ff;line-height:1.65}
+.form-area{padding:25px 30px 28px}
+label{display:block;font-weight:750;font-size:14px;margin-bottom:8px}
+textarea{display:block;width:100%;min-height:146px;padding:15px 16px;background:#f8f9fc;border:1px solid #bfc8d6;border-radius:6px;resize:vertical;color:var(--ink);font:500 16px/1.5 var(--sans)}
+textarea::placeholder{color:#657283}
+textarea:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #9db5ff;outline-offset:3px}
+.form-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:9px 0 16px;color:var(--muted);font-size:12px}
+.count{font:400 11px/1.5 var(--mono);white-space:nowrap}
+button{width:100%;display:flex;justify-content:center;align-items:center;gap:10px;background:var(--blue);color:white;border:0;border-radius:6px;font:800 15px/1.5 var(--sans);padding:15px 16px;cursor:pointer;transition:background .15s,transform .15s}
+button:hover{background:#1d39a5}button:active{transform:translateY(1px)}button:disabled{opacity:.7;cursor:wait}
+.status{font-size:13px;color:#2447c5;line-height:1.55;margin:12px 0 0}.status:empty{display:none}.status[data-error="true"]{color:#a13f26}
+.honeypot{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:19px 2px 0;color:var(--muted);font-size:12px}
+.foot a{color:var(--blue);text-decoration:none}.foot a:hover{text-decoration:underline}
+@media(max-width:380px){body{padding:18px 14px}.card-top{padding:23px 21px 25px}.form-area{padding:22px 21px 24px}.recipient{margin-bottom:20px}.foot{font-size:11px}textarea{min-height:130px}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<article class="note-card" aria-labelledby="page-title">
+<header class="card-top">
+<div class="recipient"><span>To: Shivam Gupta</span><span class="recipient-mark" aria-hidden="true">↘</span></div>
+<h1 id="page-title">Drop me<br>a note<span>.</span></h1>
+<p class="intro">Feedback, an idea, a question, or just a hello. I'd love to hear from you.</p>
+</header>
+<div class="form-area">
+<form id="note-form" action="https://formspree.io/f/mdezbppe" method="POST">
+<label for="message">Your message</label>
+<textarea id="message" name="message" placeholder="What's on your mind?" maxlength="2000" rows="5" required aria-describedby="note-privacy"></textarea>
+<div class="honeypot" aria-hidden="true"><label for="website">Leave empty</label><input id="website" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+<div class="form-meta"><span id="note-privacy">No name or email required.</span><span class="count" id="count" aria-hidden="true">0 / 2000</span></div>
+<button id="send" type="submit">Send message <span aria-hidden="true">↗</span></button>
+<p id="status" class="status" role="status" aria-live="polite"></p>
+</form>
+</div>
+</article>
+<div class="foot"><span>Delivered privately via <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Formspree</a></span><a href="/">View portfolio ↗</a></div>
+</main>
+<script>
+(function(){
+const form=document.getElementById('note-form'),message=document.getElementById('message'),button=document.getElementById('send'),status=document.getElementById('status'),count=document.getElementById('count');
+const updateCount=()=>{count.textContent=message.value.length+' / '+message.maxLength};
+function showStatus(text,error=false){status.textContent=text;status.dataset.error=String(error)}
+message.addEventListener('input',updateCount);
+form.addEventListener('submit',async function(event){
+event.preventDefault();
+if(button.disabled)return;
+if(!message.value.trim()){showStatus('Please write a note before sending.',true);message.focus();return}
+button.disabled=true;button.textContent='Sending…';showStatus('');
+try{
+const data=new FormData(form);data.set('message',message.value.trim());
+const response=await fetch(form.action,{method:'POST',body:data,headers:{Accept:'application/json'}});
+if(response.ok){form.reset();updateCount();showStatus('Thank you! Your note has been sent.')}
+else if(response.status===429){showStatus('Too many requests. Please wait a moment and try again.',true)}
+else{showStatus('Your note could not be sent. Please try again later.',true)}
+}catch(error){showStatus('Couldn’t connect. Your note is still here — please try again.',true)}
+finally{button.disabled=false;button.textContent='Send message';const arrow=document.createElement('span');arrow.setAttribute('aria-hidden','true');arrow.textContent='↗';button.append(arrow)}
+});
+})();
+</script>
+</body>
+</html>
